@@ -1,6 +1,6 @@
 # Active 2-Axis Gimbal Stabilization (Engineering Workflow)
 
-> **TÜBİTAK & TUSAŞ Lift-Up Research Project** — Design, vibration isolation, and fuzzy-logic active stabilization workflow for armored vehicle-mounted electro-optical (EO) payloads.
+> **TÜBİTAK Research Project** — Design, vibration isolation, and fuzzy-logic active stabilization workflow for armored vehicle-mounted electro-optical (EO) payloads.
 
 *(Note: Raw CAD assemblies and proprietary control models are kept private during the active research phase. This repository documents the system architecture, engineering workflow, and milestone progress.)*
 
